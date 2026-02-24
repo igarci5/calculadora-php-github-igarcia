@@ -1,5 +1,5 @@
 <?php
-$op = $_POST['op'];
+$oper = $_POST['op'];
 $numero1 = $_POST['n1'];
 $numero2 = $_POST['n2'];
 
