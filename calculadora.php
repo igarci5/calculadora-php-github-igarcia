@@ -3,7 +3,7 @@ $oper = $_POST['op'];
 $numero1 = $_POST['n1'];
 $numero2 = $_POST['n2'];
 
-if ($op == "s") {
+if ($op2 == "s") {
     $res = $n1 + $n2;
 } else if ($op == "r") {
     $res = $n1 - $n2;
